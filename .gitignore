@@ -1,0 +1,43 @@
+# Local worktrees
+.worktrees/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+auth.json
+credentials.json
+
+# Dependencies and generated application output
+node_modules/
+.next/
+dist/
+build/
+out/
+coverage/
+
+# Tool caches and test artifacts
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+test-results/
+playwright-report/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+~$*
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
